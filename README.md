@@ -1,5 +1,6 @@
 # 💫 About Me:
 - 👋 Hi, I’m Chetan Sethi<br>- 👀 I’m interested in Data and Development   <br>- 🌱 I’m currently learning anything and everything I can lay hands upon<br>- 📫 How to reach me: chetansethi58@gmail.com or https://www.linkedin.com/in/chetansethi23/<br>- 😄 Pronouns: He/Him<br>- ⚡ Fun fact: I qualified for GATE 2024 in Data Science and Artificial Intelligence.
+- Portfolio Link: https://portfolio-s1-omega.vercel.app/<br>
 
 
 ## 🌐 Socials:
